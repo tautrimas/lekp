@@ -24,6 +24,10 @@ ERROR_BODY = """<p>Tragedija, bet Jūsų puslapis neegzistuoja.</p>
 <script src="/theme/redirect.js"></script>"""
 SEARCH_BODY = """<div id="search-results"></div>
 <script src="theme/search.js" defer></script>"""
+IMAGE_SUFFIXES = {".gif", ".jpg", ".jpeg", ".png", ".svg"}
+MISSING_DOWNLOAD_WARNING = """<p class="warning"><strong>Dėmesio:</strong> {files} šiuo metu nėra. \
+Senosios svetainės failai dar neperkelti.</p>
+"""
 
 
 def parse_page(path):
@@ -91,6 +95,22 @@ def resolve_links(body, folder, root, source, missing):
 
     body = re.sub(r'<img\s[^>]*?src="([^"]*)"[^>]*>', fix_image, body)
     return re.sub(r'<a\s+href="([^"]*)"([^>]*)>(.*?)</a>', fix_link, body, flags=re.S)
+
+
+def pages_missing_downloads(bodies, missing):
+    """Pages with a missing download, and pages that link to a File* page with one."""
+    pages = {page for target, used_by in missing.items()
+             if Path(target).suffix.lower() not in IMAGE_SUFFIXES for page in used_by}
+    file_pages = "|".join(re.escape(page_url(Path(page))) for page in pages if page.startswith("File"))
+    if file_pages:
+        file_link = re.compile(rf'href="(\.\./)*({file_pages})["#]')
+        pages |= {source.as_posix() for source, body in bodies.items() if file_link.search(body)}
+    return pages - {"index.md"}
+
+
+def download_warning(source):
+    files = "šio failo" if source.name.startswith("File") else "kai kurių šio puslapio failų"
+    return MISSING_DOWNLOAD_WARNING.format(files=files)
 
 
 def render_sidebar(sidebar, root, current):
@@ -171,11 +191,14 @@ def build():
 
     missing, search_index = {}, []
     resolve_links(sidebar, Path(), "", "_sidebar.md", missing)
-    for (source, (fields, _)), body in zip(pages.items(), bodies):
+    bodies = {source: resolve_links(body, source.parent, "../" * (len(source.parts) - 1), source.as_posix(), missing)
+              for source, body in zip(pages, bodies)}
+    warned_pages = pages_missing_downloads(bodies, missing)
+    for source, (fields, _) in pages.items():
         fields["modified"] = last_modified(CONTENT / source, fields.get("modified"))
-        root = "../" * (len(source.parts) - 1)
-        body = resolve_links(body, source.parent, root, source.as_posix(), missing)
-        write_page(template, source, fields, body, sidebar)
+        body = bodies[source]
+        warning = download_warning(source) if source.as_posix() in warned_pages else ""
+        write_page(template, source, fields, warning + body, sidebar)
         if "redirect" not in fields:
             search_index.append({"title": fields["title"], "url": page_url(source) or "./", "text": plain_text(body)})
 

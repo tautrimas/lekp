@@ -9,10 +9,10 @@ modified: "2010-01-14 09:44"
 
 :::
 
--   [Svetainė perkelta į GitHub Pages](../News/SvetainėPerkeltaĮGitHubPages.md)
--   [Sudarytas veikiantis Mac OS X išdėstymas](../News/SudarytasVeikiantisMacOSXIšdėstymas.md)
--   [Paskelbta išdėstymo sudarymo metodika](../News/PaskelbtaIšdėstymoSudarymoMetodika.md)
--   [Sveikas pasauli!](../News/SveikasPasauli.md)
+-   2026-12-30 – [Svetainė perkelta į GitHub Pages](../News/SvetainėPerkeltaĮGitHubPages.md)
+-   2010-01-14 – [Sudarytas veikiantis Mac OS X išdėstymas](../News/SudarytasVeikiantisMacOSXIšdėstymas.md)
+-   2009-11-23 – [Paskelbta išdėstymo sudarymo metodika](../News/PaskelbtaIšdėstymoSudarymoMetodika.md)
+-   2009-11-19 – [Sveikas pasauli!](../News/SveikasPasauli.md)
 
 ::: clear
 :::

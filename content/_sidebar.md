@@ -1,7 +1,6 @@
 - [Pagrindinis](index.md)
 - [Naujienos](News/News.md)
 - ![Facebook icon](theme/images/fb_icon.png){width=20px} [Facebook LEKP grupė](https://www.facebook.com/groups/981472761868680/)
-- [![Gitter](theme/images/gitter.png)](https://gitter.im/lekp-community/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 - [D.U.K.](DUK.md)
 - Klaviatūra
     - [Išdėstymai](Išdėstymai.md)
@@ -26,7 +25,6 @@
 
 - [Čia yra viki!](ČiaViki.md)
 - [Visi naujausi pakeitimai](https://github.com/tautrimas/lekp/commits/master)
-- [Smėlio dėžė](WikiSandbox.md)
 
 ::: suggest
 [Pasiūlyti meniu punktą](MeniuSiūlymai.md)

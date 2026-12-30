@@ -7,7 +7,7 @@ Failai ir paveikslėliai laikomi GitHub, kartu su puslapių tekstu.
 
 ## Kaip įkelti failą
 
-1.  Meniu viršuje spausk **Prisegti**. Atsidarys GitHub įkėlimo puslapis tos [grupės](Grupė.md) failams.
+1.  Atidaryk [GitHub įkėlimo puslapį](https://github.com/tautrimas/lekp/upload/master/content/uploads/Main).
 1.  Nutempk failą į langą arba išsirink jį iš kompiuterio.
 1.  Trumpai aprašyk, ką įkeli, ir patvirtink.
 

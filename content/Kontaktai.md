@@ -9,7 +9,7 @@ modified: "2024-06-21 10:46"
 
 :::
 
-Klausimus, pasiūlymus ar kitas mintis galite užduoti [Facebook grupėje](https://www.facebook.com/groups/981472761868680/) arba [Gitter](https://gitter.im/lekp-community/community).
+Klausimus, pasiūlymus ar kitas mintis galite užduoti [Facebook grupėje](https://www.facebook.com/groups/981472761868680/).
 
 ::: clear
 :::

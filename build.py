@@ -97,6 +97,25 @@ def resolve_links(body, folder, root, source, missing):
     return re.sub(r'<a\s+href="([^"]*)"([^>]*)>(.*?)</a>', fix_link, body, flags=re.S)
 
 
+def inbound_links(bodies):
+    """Pages that link to each page. Sidebar links do not count."""
+    inbound = {}
+    for source, body in bodies.items():
+        for url in re.findall(r'<a\s+href="([^"#]+\.md)["#]', body):
+            target = Path(os.path.normpath(source.parent / unquote(html.unescape(url))))
+            if not is_external(url) and target != source:
+                inbound.setdefault(target, set()).add(source)
+    return inbound
+
+
+def render_inbound(sources, pages, root):
+    if not sources:
+        return ""
+    titles = sorted((pages[source][0]["title"], root + page_url(source) or "./") for source in sources)
+    items = "".join(f'<li><a href="{url}">{html.escape(title)}</a></li>' for title, url in titles)
+    return f"<details><summary>Nuorodos į čia ({len(titles)})</summary><ul>{items}</ul></details>"
+
+
 def pages_missing_downloads(bodies, missing):
     """Pages with a missing download, and pages that link to a File* page with one."""
     pages = {page for target, used_by in missing.items()
@@ -121,7 +140,7 @@ def render_sidebar(sidebar, root, current):
     return body.replace(current_link, current_link.replace("<li>", '<li class="current">'), 1)
 
 
-def write_page(template, source, fields, body, sidebar, root=None):
+def write_page(template, source, fields, body, sidebar, root=None, inbound=""):
     name = source.with_suffix("").as_posix()
     group = source.parent.name or "Main"
     root = "../" * (len(source.parts) - 1) if root is None else root
@@ -139,7 +158,7 @@ def write_page(template, source, fields, body, sidebar, root=None):
     output.write_text(template.substitute(
         title=html.escape(fields["title"]), head="\n\t".join(head), root=root, home=root or "./",
         group=html.escape(group), group_url=(root or "./") if group == "Main" else f"{root}{quote(group)}/{quote(group)}",
-        page_url=url, repository=REPOSITORY, source=quote(source.as_posix()), name=quote(source.stem),
+        page_url=url, repository=REPOSITORY, source=quote(source.as_posix()), inbound=inbound,
         modified=f"<p>Puslapis paskutinį kartą keistas {html.escape(modified)}</p>" if modified else "", body=body, sidebar=render_sidebar(sidebar, root, url),
     ), encoding="utf-8")
 
@@ -187,18 +206,21 @@ def build():
     sources = sorted(path.relative_to(CONTENT) for path in CONTENT.rglob("*.md") if path.name[0] != "_")
     pages = {source: parse_page(CONTENT / source) for source in sources}
     with ThreadPoolExecutor() as executor:
-        bodies = list(executor.map(lambda page: render_markdown(page[1]), pages.values()))
+        bodies = dict(zip(pages, executor.map(lambda page: render_markdown(page[1]), pages.values())))
+    inbound = inbound_links(bodies)
 
     missing, search_index = {}, []
     resolve_links(sidebar, Path(), "", "_sidebar.md", missing)
     bodies = {source: resolve_links(body, source.parent, "../" * (len(source.parts) - 1), source.as_posix(), missing)
-              for source, body in zip(pages, bodies)}
+              for source, body in bodies.items()}
     warned_pages = pages_missing_downloads(bodies, missing)
     for source, (fields, _) in pages.items():
         fields["modified"] = last_modified(CONTENT / source, fields.get("modified"))
         body = bodies[source]
         warning = download_warning(source) if source.as_posix() in warned_pages else ""
-        write_page(template, source, fields, warning + body, sidebar)
+        root = "../" * (len(source.parts) - 1)
+        write_page(template, source, fields, warning + body, sidebar,
+                   inbound=render_inbound(inbound.get(source), pages, root))
         if "redirect" not in fields:
             search_index.append({"title": fields["title"], "url": page_url(source) or "./", "text": plain_text(body)})
 

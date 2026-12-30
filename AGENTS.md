@@ -23,10 +23,6 @@ Static site for https://lekp.info, hosted on GitHub Pages (`tautrimas/lekp`).
 - Commit with the GitHub noreply address, never a real one.
 - Keep personal setup (SSH hosts, accounts, local paths) out of this repository. It belongs in the untracked `HANDOFF.md`.
 
-## TODO: vandalized page
-
-- [ ] `content/Profiles/Tautrimas.md` is empty on purpose. Restore the original content.
-
 ## TODO: missing files
 
 These files of the old site are lost for now. Put each one at its path and the link works again. The old host is offline. The Wayback Machine blocks scripts, so save files from it in a browser.

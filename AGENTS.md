@@ -19,7 +19,7 @@ Static site for https://lekp.info, hosted on GitHub Pages (`tautrimas/lekp`).
 - Never put email addresses in this public repository: not in pages, images, docs or commit metadata.
 - Never commit `data/`. The PmWiki files contain password hashes and editor IP addresses.
 - `master` accepts only pull requests with a passing `build` check. The build fails on a link to a page that does not exist.
-- The build only warns about other missing files (images, downloads) and shows them as plain text. Add the file at the printed path to fix the link.
+- The build only warns about other missing files (images, downloads) and shows them as plain text. Pages with a missing download, and pages that link to such a `File*.md` page, also get a warning box. Add the file at the printed path to fix the link.
 - Page scripts go in files under `theme/`. The Content-Security-Policy in `theme/page.html` blocks inline scripts, `javascript:` links and scripts from other sites.
 - The footer date is the `modified` field until a page has a second commit, then the date of its last commit.
 - Commit with the GitHub noreply address, never a real one.

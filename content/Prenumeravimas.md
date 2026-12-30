@@ -3,37 +3,28 @@ title: "Prenumeravimas"
 modified: "2010-01-15 20:58"
 ---
 
-Puslapių pakeitimai stebimi keliais būdais:
+Svetainės pakeitimus galima stebėti keliais būdais.
 
-## Individualių puslapių pakeitimai
+## Peržiūra naršyklėje
 
-### Sąrašas
+-   Visi pakeitimai matomi [bendroje istorijoje](https://github.com/tautrimas/lekp/commits/master).
+-   Vieno puslapio pakeitimus parodo nuoroda **Istorija** viršuje dešinėje. Pavyzdžiui, [šio puslapio istorija](https://github.com/tautrimas/lekp/commits/master/content/Prenumeravimas.md).
 
-Sektinus puslapius galima įrašyti atskirame puslapyje, sąraše.
+## Prenumerata srautu
 
--   Sukuriame puslapį pvz.: [Tautrimas-seka](Profiles/Tautrimas-seka.md). (Įveskite naršyklės laukelyje reikiamą puslapio vardą ir gausite pasiūlymą kurti puslapį).
--   Įrašę naršyklėje `http://lekp.info/Profiles/Tautrimas-seka?action=atom`, pamatysime, jog rodoma sąraše išvardintų puslapių atnaujinimai srauto pavidalu, kurį galima prenumeruoti.
+Jei nori sekti pakeitimus nesilankydamas be reikalo svetainėje, prenumeruok juos srautu (Atom). Reikės tik srautų skaityklės. Nukopijuok į ją reikiamą adresą kaip naują srautą (angl. *new feed* ar *add feed*):
 
-Norėdami turėti tokį sąrašą, susikurkite puslapį su `-seka` galūne [Profiles](Profiles/Profiles.md) grupėje ir įrašykite sektinus puslapius. Prenumeruokite ir... viskas! Daugiau informacijos: [WebFeeds](https://www.pmwiki.org/wiki/PmWiki/WebFeeds).
+-   **Visi pakeitimai**:\
+    <https://github.com/tautrimas/lekp/commits/master.atom>
+-   **Vienas puslapis**, pavyzdžiui, [DUK](DUK.md):\
+    <https://github.com/tautrimas/lekp/commits/master/content/DUK.md.atom>
+-   **Visa [grupė](Grupė.md)**, pavyzdžiui, [Naujienos](News/News.md):\
+    <https://github.com/tautrimas/lekp/commits/master/content/News.atom>
 
-### Vieno puslapio prenumerata
+Kito puslapio srauto adresą gausi paprastai: spausk **Istorija** ir adreso gale prirašyk `.atom`.
 
-Kiekvienas puslapis turi savo **[istoriją](https://github.com/tautrimas/lekp/commits/master/content/Prenumeravimas.md)**. Norint ją prenumeruoti, reikia pridėti `?action=pagefeed` prie puslapio vardo adreso laukelyje (tarkim `http://lekp.info/Prenumeravimas?action=pagefeed`). [PageFeed](https://www.pmwiki.org/wiki/Cookbook/PageFeed) dokumentacija.
+Nori sekti kelis puslapius? Užsiprenumeruok kiekvieno jų srautą atskirai.
 
-## Visi pakeitimai
+## Pranešimai iš GitHub
 
--   Visų puslapių pakeitimai matomi puslapyje **[AllRecentChanges](https://github.com/tautrimas/lekp/commits/master)**.
--   Tam tikros [grupės](Grupė.md) pakeitimai matomi tos grupės puslapyje **RecentChanges**. Pvz.: **[RecentChanges](https://github.com/tautrimas/lekp/commits/master)** arba **[RecentChanges](https://github.com/tautrimas/lekp/commits/master)**.
-
-### Pakeitimų stebėjimas
-
-Jei norite sekti šiuos pakeitimus nesilankydami be reikalo svetainėje, galite juos prenumeruoti srautu (RSS arba Atom). Reikės tik srauto skaityklės ([Google reader](http://www.google.com/reader) arba kt.).
-
-1.  Nukeliaukite, tarkime, į [AllRecentChanges](https://github.com/tautrimas/lekp/commits/master).
-1.  Jei adreso juostoje atsirado srauto ikonėlė, spauskite ją ir užsiprenumeruokite srautą.
-1.  Jei ne,
-    1.  Naršyklėje adreso gale prirašykite ?action=atom (arba =rss. Atom – naujesnis formatas). Spauskite Įvesti (angl. Enter).\
-        Jei naudojate pakankamai atnaujintą naršyklę, išvysite pasiūlymą prenumeruoti šį srautą keliomis tarnybomis. Tarp jų bus ir minėtasis *Google Reader*.
-    1.  Jei naršyklė nedavė jokio pasirinkimo, nukopijuokite visą srauto adresą (tarkim **http://lekp.info/Site/AllRecentChanges?action=atom** ir įveskite į savo srauto skaityklę kaip naują srautą (angl. *new feed* ar *create feed*).
-
-Dabar, apsilankę srauto skaityklėje matysite puslapių pakeitimus vos tik jie atsiras.
+Jei turi GitHub paskyrą, [svetainės saugykloje](https://github.com/tautrimas/lekp) spausk **Watch**. Tuomet GitHub praneš apie naujus aptarimus ir siūlomus pakeitimus.

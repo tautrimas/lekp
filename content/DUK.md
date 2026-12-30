@@ -11,7 +11,7 @@ LEKP - **L**ietuviškos **E**rgonomiškos **K**laviatūros **P**rojektas. Tokiu 
 
 Daug kartų mažiau, nei reikėjo išmokti [QWERTY](QWERTY.md). Jei tiksliau, tai laikas priklauso nuo labai daug ko, bet apytiksliai tai turėtų užtrukti nedaugiau kaip porą mėnesių, kad sugrįžtumėte prie greičio artimo buvusiajam. Nepamirškite, kad jūsų pirštai jau yra koordinuoti, todėl mokymasis yra daug lengvesnis, nei koks jis buvo pačioje jūsų susipažinimo su kompiuteriu pradžioje.
 
-[Sirex](Profiles/Sirex.md) Pasiekė 50 žodžių per minutę greitį per **mėnesį**: [forumas.lekp.info/forum/viewtopic.php?id=11](http://forumas.lekp.info/forum/viewtopic.php?id=11)
+[Sirex](Profiles/Sirex.md) Pasiekė 50 žodžių per minutę greitį per **mėnesį** (tema buvo senajame LEKP forume, kuris nebeveikia).
 
 Svetainės autoriui pakako **nedaugiau kaip mėnesio** praktikos, kad galėtų sukurti ir užpildyti [senąją LEKP svetainę](SenojiLekpSvetainė.md).
 

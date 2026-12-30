@@ -3,15 +3,37 @@ title: "Prisegimas"
 modified: "2009-11-19 11:48"
 ---
 
-Meniu viršuje spauskite **Prisegti** ir išsirinkite failą. Leidžiamos ne visos galūnės dėl saugumo, bet dauguma turėtų tikti. Esant tokiems nesklandumams, tiesiog suspauskite bylą .zip, .rar, tar.gz ar kitokiu formatu ir tuomet bandykite įkelti iš naujo.
+Failai ir paveikslėliai laikomi GitHub, kartu su puslapių tekstu.
 
-Prisegimo dokumentacijoje yra labai daug naudingos informacijos, bet aiškumo dėlei paminėsime kelis svarbius punktus:
+## Kaip įkelti failą
 
--   Įkelti galima ir [paveiksliukus](Redagavimas.md) vaizduotinus svetainėje, ir failus atsisiuntimui.
--   Įkėlus failą į serverį, jį reikia prisegti. Tai daroma sintaksės pagalba. Prisegti galima bet kuriame puslapyje bet kiek kartų po įkėlimo.
--   Prisegimo sintaksė: *\[\[Attach:failo\_vardas.zip\]\]* arba jei tai paveikslėlis *Attach:paveikslelis.png* (be išorinių skliaustų).
--   Didžiausias galimas dydis yra **5MB**.
+1.  Meniu viršuje spausk **Prisegti**. Atsidarys GitHub įkėlimo puslapis tos [grupės](Grupė.md) failams.
+1.  Nutempk failą į langą arba išsirink jį iš kompiuterio.
+1.  Trumpai aprašyk, ką įkeli, ir patvirtink.
 
-Visi vienos [grupės](Grupė.md) failai yra rodomi prisegimo formos apačioje.
+Jei GitHub neleidžia kelti failų, vadinasi, neturi teisės keisti svetainės tiesiogiai. Tuomet yra du keliai:
 
-**Įkėlus neteisingą failą**, arba **neteisingu vardu**, įkelkite naująjį iš naujo nauju pavadinimu. Seno pavadinimą įrašykite [ištrintinų failų](IštrintiniFailai.md) sąraše su kokia nors priežastimi. [Administratorius](Profiles/Tautrimas.md) artimiausiu laiku panaikins bylą.
+-   Pasidaryk [savo kopiją](https://github.com/tautrimas/lekp/fork) (*Fork*). Joje atidaryk katalogą `content/uploads/Main`, spausk **Add file**, **Upload files**, o įkėlęs – **Contribute**, **Open pull request**.
+-   Arba tiesiog prisek failą prie naujos žinutės [aptarimuose](https://github.com/tautrimas/lekp/issues) ir parašyk, kuriam puslapiui jis skirtas.
+
+## Kaip įdėti failą į puslapį
+
+Įkeltas failas pats puslapyje neatsiras. [Redaguok](Redagavimas.md) puslapį ir įrašyk nuorodą arba paveikslėlį:
+
+```
+[Mano failas](uploads/Main/failo_vardas.zip)
+
+![Paveikslėlio aprašymas](uploads/Main/paveikslelis.png)
+```
+
+Tą patį failą galima naudoti bet kuriame puslapyje, bet kiek kartų.
+
+## Verta žinoti
+
+-   Per naršyklę galima įkelti iki **25 MB** dydžio failą.
+-   Paveikslėlius galima dėti ir į [`content/images`](https://github.com/tautrimas/lekp/tree/master/content/images) katalogą. Tuomet kelias puslapyje yra `images/paveikslelis.png`.
+-   Didžiosios ir mažosios raidės failo varde skiriasi. Tarpų verčiau nenaudok.
+-   Jei failo nurodytu keliu nėra, vietoje nuorodos matysis pilkas tekstas.
+-   Viskas, ką įkeli, matoma viešai ir lieka pakeitimų istorijoje.
+
+**Įkėlei neteisingą failą?** Įkelk teisingą tuo pačiu vardu ir jis pakeis senąjį. Jei failą reikia ištrinti, parašyk [aptarimuose](https://github.com/tautrimas/lekp/issues), kurį ir kodėl.

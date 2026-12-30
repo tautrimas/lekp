@@ -9,9 +9,9 @@ Tai taip pat lietuviškas ergonomiškas išdėstymas. Autorius nesukūrė jam sv
 
 ## Informacija internete
 
-Kūrimo progresas įamžintas Valstybinės lietuvių kalbos komisijos forumo temoje temoje [www.vlkk.lt/lit/65277?page=12](http://www.vlkk.lt/lit/65277?page=12). Autorius pasivadinęs **Mėgėjo** slapyvardžiu. Autorius teigia, kad idėjos pradžią gavo iš [pradmenes.net/tekstu_katalogas/remigijus/klaviatura.html](http://pradmenes.net/tekstu_katalogas/remigijus/klaviatura.html), bet nuoroda nebeveikia (tekstas pasiekiamas per archive.org [web.archive.org/web/*/http://pradmenes.net/tekstu_katalogas/remigijus/klaviatura.html](http://web.archive.org/web/*/http://pradmenes.net/tekstu_katalogas/remigijus/klaviatura.html)).
+Kūrimo progresas įamžintas Valstybinės lietuvių kalbos komisijos forumo temoje (www.vlkk.lt/lit/65277?page=12, puslapio nebėra). Autorius pasivadinęs **Mėgėjo** slapyvardžiu. Autorius teigia, kad idėjos pradžią gavo iš pradmenes.net/tekstu\_katalogas/remigijus/klaviatura.html, bet nuoroda nebeveikia (tekstas pasiekiamas per archive.org [web.archive.org/web/*/http://pradmenes.net/tekstu_katalogas/remigijus/klaviatura.html](http://web.archive.org/web/*/http://pradmenes.net/tekstu_katalogas/remigijus/klaviatura.html)).
 
-Tuomet ubuntu.lt forumo temoje [www.ubuntu.lt/forum/viewtopic.php?f=7&t=2908](http://www.ubuntu.lt/forum/viewtopic.php?f=7&t=2908) **vardulis** pateikia dar šiek tiek komentarų. Įspūdis, jog tai tas pats autorius.
+Tuomet ubuntu.lt forumo temoje (www.ubuntu.lt/forum/viewtopic.php?f=7&t=2908, puslapio nebėra) **vardulis** pateikia dar šiek tiek komentarų. Įspūdis, jog tai tas pats autorius.
 
 Tvarkyklės: [Lietklavtikr-ergo.zip](uploads/Main/Lietklavtikr-ergo.zip) (šaltinis: [www.mediafire.com/?uenhdrbznm3](http://www.mediafire.com/?uenhdrbznm3))
 

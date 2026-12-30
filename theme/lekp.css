@@ -28,6 +28,7 @@ code { font-size: 12px; overflow-wrap: anywhere; }
 .large { font-size: 144%; }
 .gray { color: gray; }
 .missing { color: #999; border-bottom: 1px dotted #999; cursor: help; }
+#content p.warning { border: 1px solid #930; padding: 8px 10px; margin-bottom: 15px; background: #fff8e8; color: #930; }
 .download { text-align: center; margin-bottom: 25px; }
 .download p:last-child { background: #000; padding: 10px !important; }
 .download .button { color: #fff; font-weight: bold; }

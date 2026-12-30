@@ -160,6 +160,7 @@ def build():
         bodies = list(executor.map(lambda page: render_markdown(page[1]), pages.values()))
 
     missing, search_index = {}, []
+    resolve_links(sidebar, Path(), "", "_sidebar.md", missing)
     for (source, (fields, _)), body in zip(pages.items(), bodies):
         fields["modified"] = last_modified(CONTENT / source, fields.get("modified"))
         root = "../" * (len(source.parts) - 1)
@@ -174,9 +175,13 @@ def build():
         write_page(template, Path(group, "index.md"), {"title": group, "redirect": f"{group}.md"}, "", sidebar)
     (OUTPUT / "search.json").write_text(json.dumps(search_index, ensure_ascii=False), encoding="utf-8")
 
+    broken_pages = [target for target in missing if target.endswith(".md")]
     for target, used_by in sorted(missing.items()):
-        prefix = "::warning::" if os.environ.get("GITHUB_ACTIONS") else "warning: "
+        level = "error" if target in broken_pages else "warning"
+        prefix = f"::{level}::" if os.environ.get("GITHUB_ACTIONS") else f"{level}: "
         print(f"{prefix}missing file content/{target} (used by {', '.join(sorted(used_by))})")
+    if broken_pages:
+        raise SystemExit(f"Build failed: {len(broken_pages)} links to pages that do not exist")
     print(f"Built {len(sources)} pages into {OUTPUT}/")
 
 

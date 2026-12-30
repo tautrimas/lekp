@@ -9,6 +9,7 @@ modified: "2010-01-14 09:44"
 
 :::
 
+-   [Svetainė perkelta į GitHub Pages](../News/SvetainėPerkeltaĮGitHubPages.md)
 -   [Sudarytas veikiantis Mac OS X išdėstymas](../News/SudarytasVeikiantisMacOSXIšdėstymas.md)
 -   [Paskelbta išdėstymo sudarymo metodika](../News/PaskelbtaIšdėstymoSudarymoMetodika.md)
 -   [Sveikas pasauli!](../News/SveikasPasauli.md)

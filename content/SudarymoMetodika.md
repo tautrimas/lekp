@@ -67,9 +67,9 @@ Daugiau informacijos apie simbolius: [Skaičiai ženklai](SkaičiaiŽenklai.md).
 ## Kiti darbai
 
 -   [An Optimal Keyboard Layout Project](http://www.pvv.org/~hakonhal/main.cgi/keyboard/optimal/)
--   [Peter Klausler mėginimas](http://klausler.com/evolved.html)
+-   Peter Klausler mėginimas (klausler.com/evolved.html, puslapio nebėra)
 -   ...
 
 ## Komentarai
 
-Kai klaviatūra buvo sudarinėjama 2007-aisiais, neturėta tiek patirties, kurios pozicijos yra patogesnės už kitas. Dabar, jei būtų redaguojamas LEKP išdėstymas, kai kurios taisyklės būtų perrašomos ir greičiausiai genetiniai algoritmai pasiūlytų kitokį išdėstymą. Jei būtų nuspręsta redaguoti ir taip efektyvią klaviatūrą, labai svarbi būtų ir Jūsų, LEKP naudotojų nuomonė, kuria pasidalintumėte kad ir dabar [forume](http://forumas.lekp.info/forum/).
+Kai klaviatūra buvo sudarinėjama 2007-aisiais, neturėta tiek patirties, kurios pozicijos yra patogesnės už kitas. Dabar, jei būtų redaguojamas LEKP išdėstymas, kai kurios taisyklės būtų perrašomos ir greičiausiai genetiniai algoritmai pasiūlytų kitokį išdėstymą. Jei būtų nuspręsta redaguoti ir taip efektyvią klaviatūrą, labai svarbi būtų ir Jūsų, LEKP naudotojų nuomonė, kuria pasidalintumėte kad ir dabar [Facebook grupėje](https://www.facebook.com/groups/981472761868680/) (senasis forumas nebeveikia).

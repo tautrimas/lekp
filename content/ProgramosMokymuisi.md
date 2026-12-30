@@ -4,7 +4,7 @@ description: "Programos, instrukcijos ir pamokos tam, kad greičiau išmoktumėt
 modified: "2023-07-12 15:21"
 ---
 
-## Pamokos skirtos „TypeFaster“ programai '\^(Windows)\^'
+## Pamokos skirtos „TypeFaster“ programai ^(Windows)^
 
 **Pastaba**, programos oficialus puslapis nebeveikia 2023 m. Galbūt ši versija vis dar veikia: <https://sourceforge.net/projects/typefaster/>
 
@@ -18,7 +18,7 @@ Diegimas:
 1.  Spaudžiame Edit Settings\>Change layouts enabled ir pažymime LEKP. Save\>OK.
 1.  Diegimas baigtas.
 
-## Pamokos skirtos „KTouch“ programai '\^(Linux)\^'
+## Pamokos skirtos „KTouch“ programai ^(Linux)^
 
 [FilePamokosKTouch](FilePamokosKTouch.md)
 
@@ -32,4 +32,4 @@ Diegimas:
 1.  Taip pat importuojame pamokas *ktouch\_lesson\_lt\_lekp.xml*.
 1.  Baigta.
 
-Papildomos informacijos ieškokite [forumo temoje](http://forumas.lekp.info/forum/viewtopic.php?id=12).
+Papildoma informacija buvo senojo LEKP forumo temoje, bet forumas nebeveikia.

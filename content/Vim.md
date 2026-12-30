@@ -25,4 +25,4 @@ Ji sukeičia navigacijos klavišus taip, kad šie taptų intuityvesni. Kairė ra
 
 `set langmap=/1,\\\\2,.3,\\,4,f5,!6,w7,ų8,į9,(0,)-,:=,qq,gw,re,lr,dt,čy,ju,ui,ėo,ęp,?[,=],aa,ks,sd,tf,mg,ph,nj,ek,il,o\\;,y','\\\\,zz,xx,cc,vv,žb,šn,bm,ū\\,,ą.,h/,#!,@@,{#,}$,F%,–^,W&,Ų*,Į(,„),“_,&+,QQ,GW,RE,LR,DT,ČY,JU,UI,ĖO,ĘP,[{,]},AA,KS,SD,TF,MG,PH,NJ,EK,IL,O:,Y\",_\\|,ZZ,XX,CC,VV,ŽB,ŠN,BM,Ū<,Ą>,H?`
 
-Susijusi diskusija [forume](http://forumas.lekp.info/forum/viewtopic.php?pid=28#p28).
+Susijusi diskusija buvo senajame LEKP forume, kuris nebeveikia.

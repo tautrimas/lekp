@@ -19,6 +19,6 @@ Padėkite sklisti žiniai apie LEKP:
 `<a href="https://lekp.info" target="_blank"><img style="border: 0px" src="https://lekp.info/images/LEKPskydelis.gif"/></a>`
 
 **BB kodas**:\
-`[url=https://lekp.info][img]http://lekps.info/images/LEKPskydelis.gif[/img][/url]`
+`[url=https://lekp.info][img]https://lekp.info/images/LEKPskydelis.gif[/img][/url]`
 
 :::

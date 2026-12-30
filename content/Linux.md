@@ -27,10 +27,10 @@ Jau tikriausiai supratote, kad reikia kokiu nors būdu automatiškai paleisti ta
 1.  Vykdome komandą **wget http://lekp.info/uploads/Main/lekp -O /usr/share/X11/xkb/symbols/lekp** root vartotojo teisėmis.
 1.  */home/vartotojo\_vardas/* kataloge sukuriame failą **.xinitrc** (jeigu jis yra tai tiesiog paredaguojame). Vėlgi, tai tik dar vienas būdas paleisti komandą automatiškai.
 1.  Faile įrašome naują eilutę **xset r 66**.
-1.  Išdėstymus galima padaryti pasiekiamus per savo grafinės aplinkos klaviatūrų išdėstymų programą – taip keisti juos bus patogiausia ir intuityviausia (KDE [instrukcija](http://forumas.lekp.info/forum/viewtopic.php?id=21) ; GNOME [instrukcija](http://forumas.lekp.info/forum/viewtopic.php?pid=122#p122)).
+1.  Išdėstymus galima padaryti pasiekiamus per savo grafinės aplinkos klaviatūrų išdėstymų programą – taip keisti juos bus patogiausia ir intuityviausia (KDE ir GNOME instrukcijos buvo senajame LEKP forume, kuris nebeveikia).
 1.  Norėdami iš karto naudoti išdėstymą, konsolėje rašykite: **setxkbmap lekp** arba **setxkbmap lekp a** arba **setxkbmap lekp batlicplus**.
 1.  Numatytąjį išdėstymą galite patys nustatyti */etc/X11/xorg.conf* faile pakeisdami **Option "Xkblayout"** eilutę, nustatydami **"Option "Xkblayout" "\<lekp, lekpa arba balticplus\>""**.
 
 ## VIM
 
-[Sirex](Profiles/Sirex.md) pritaikė VIM redaktorių LEKP išdėstymui: [forumas.lekp.info/forum/viewtopic.php?pid=28#p28](http://forumas.lekp.info/forum/viewtopic.php?pid=28#p28)
+[Sirex](Profiles/Sirex.md) pritaikė VIM redaktorių LEKP išdėstymui. Žiūrėti [Vim](Vim.md). Senojo LEKP forumo tema nebepasiekiama.

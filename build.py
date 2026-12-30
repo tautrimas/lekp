@@ -61,7 +61,8 @@ def resolve_links(body, folder, root, source, missing):
     """Point .md links at pages and flag files that are not in the repository."""
     def exists(url):
         target = Path(os.path.normpath(folder / unquote(url.partition("#")[0])))
-        found = (CONTENT / target).exists() or target.parts[0] == "theme" and target.exists()
+        inside = not target.is_absolute() and ".." not in target.parts
+        found = inside and ((CONTENT / target).exists() or target.parts[0] == "theme" and target.exists())
         if not found:
             missing.setdefault(target.as_posix(), set()).add(source)
         return found
@@ -117,9 +118,9 @@ def write_page(template, source, fields, body, sidebar, root=None):
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(template.substitute(
         title=html.escape(fields["title"]), head="\n\t".join(head), root=root, home=root or "./",
-        group=group, group_url=(root or "./") if group == "Main" else f"{root}{group}/{group}",
+        group=html.escape(group), group_url=(root or "./") if group == "Main" else f"{root}{quote(group)}/{quote(group)}",
         page_url=url, repository=REPOSITORY, source=quote(source.as_posix()), name=quote(source.stem),
-        modified=f"<p>Puslapis paskutinį kartą keistas {modified}</p>" if modified else "", body=body, sidebar=render_sidebar(sidebar, root, url),
+        modified=f"<p>Puslapis paskutinį kartą keistas {html.escape(modified)}</p>" if modified else "", body=body, sidebar=render_sidebar(sidebar, root, url),
     ), encoding="utf-8")
 
 
@@ -147,7 +148,16 @@ def serve(port):
             pass
 
 
+def reject_symlinks():
+    """A symlink would publish a file from outside the repository."""
+    for folder in (CONTENT, THEME):
+        for path in (folder, *folder.rglob("*")):
+            if path.is_symlink():
+                raise SystemExit(f"Build failed: {path} is a symlink")
+
+
 def build():
+    reject_symlinks()
     shutil.rmtree(OUTPUT, ignore_errors=True)
     shutil.copytree(CONTENT, OUTPUT, ignore=shutil.ignore_patterns("*.md", ".*"))
     shutil.copytree(THEME, OUTPUT / "theme", ignore=shutil.ignore_patterns("page.html", ".*"))

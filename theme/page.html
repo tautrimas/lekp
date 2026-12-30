@@ -2,11 +2,13 @@
 <html lang="lt">
 <head>
 	<meta charset="utf-8">
+	<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>$title :: LEKP</title>
 	$head
 	<link rel="stylesheet" href="${root}theme/style.css">
 	<link rel="stylesheet" href="${root}theme/lekp.css">
+	<script src="${root}theme/print.js" defer></script>
 </head>
 <body>
 
@@ -42,7 +44,7 @@ $body
 						<li><a href="$repository/edit/master/content/$source"><strong>Redaguoti</strong></a></li>
 						<li><a href="$repository/upload/master/content/uploads/$group">Prisegti</a></li>
 						<li><a href="$repository/commits/master/content/$source">Istorija</a></li>
-						<li><a href="javascript:window.print()">Spausdinti</a></li>
+						<li><a id="print" href="#">Spausdinti</a></li>
 						<li><a href="${root}search?q=$name">Nuorodos į</a></li>
 						<li><a class="discuss" href="$repository/issues">Aptarimas</a></li>
 						<li><a href="${root}Prenumeravimas">Prenumeravimas</a></li>

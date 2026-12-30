@@ -83,3 +83,4 @@ Jo nebėra. Žiūrėti [Caps Lock](CapsLock.md).
 ### Ar galima naudotis LEKP su VIM redaktoriumi?
 
 Žinoma. Žiūrėti [Vim](Vim.md).
+[x](NeraTokio.md)

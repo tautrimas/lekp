@@ -14,7 +14,7 @@
 #contentleft ol li { margin-top: 0; }
 #content p img { float: none; margin: 0; }
 #wikitext img { max-width: 100%; height: auto; }
-#wikitext img[src$="images/lekp.png"] { width: 561px; display: block; }
+#wikitext img[src$="images/lekp.png"] { display: block; }
 #wikitext p:has(> img[src$="images/lekp.png"]) { padding-bottom: 0; }
 pre, pre code { font-family: Menlo, Consolas, "DejaVu Sans Mono", monospace; }
 pre { line-height: 13px; width: auto; margin: 0 0 15px; }

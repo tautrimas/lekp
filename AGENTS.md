@@ -30,11 +30,6 @@ These files of the old site are lost for now. Put each one at its path and the l
 
 - [ ] `content/downloads/keyboardcompare.zip` - used by `QwertyĄžertyLekp.md`
 - [ ] `content/downloads/tekstas2.rar` - used by `QwertyĄžertyLekp.md`
-- [ ] `content/images/LEKPskydelis.gif` - used by `Viešinti.md`
-- [ ] `content/images/avatar.jpg` - used by `Kontaktai.md`
-- [ ] `content/images/baltic+.jpg` - used by `Išdėstymai.md`
-- [ ] `content/images/lekpa.png` - used by `Išdėstymai.md`
-- [ ] `content/images/palyg.gif` - used by `QwertyĄžertyLekp.md`
 - [ ] `content/uploads/Main/Baltic_1.1.zip` - used by `FileBaltic.md`
 - [ ] `content/uploads/Main/Baltic_vista_1.0.zip` - used by `FileBalticVista.md`
 - [ ] `content/uploads/Main/LEKP_1.1.zip` - used by `FileLekp.md`
@@ -46,8 +41,6 @@ These files of the old site are lost for now. Put each one at its path and the l
 - [ ] `content/uploads/Main/LEKPa_scenarijus_1.0_BETA.zip` - used by `Windows.md`
 - [ ] `content/uploads/Main/LEKPa_vista_1.1.zip` - used by `FileLekpaVista.md`
 - [ ] `content/uploads/Main/Lietklavtikr-ergo.zip` - used by `LithuanianErgonomic.md`
-- [ ] `content/uploads/Main/Normal.dot` - used by `Windows.md`
-- [ ] `content/uploads/Main/Normal.dotm` - used by `Windows.md`
 - [ ] `content/uploads/Main/SpausdBaltic.zip` - used by `Spausdinimui.md`
 - [ ] `content/uploads/Main/SpausdLEKP.zip` - used by `Spausdinimui.md`
 - [ ] `content/uploads/Main/SpausdLEKPa.zip` - used by `Spausdinimui.md`
@@ -55,7 +48,3 @@ These files of the old site are lost for now. Put each one at its path and the l
 - [ ] `content/uploads/Main/lekp` - used by `FileLekpLinux.md`
 - [ ] `content/uploads/Main/lst.gif` - used by `LietuviškaStandartinėKlaviatūra.md`
 - [ ] `content/uploads/Main/lt` - used by `FileLtLinux.md`
-- [ ] `content/uploads/Main/qwerty_monument.jpg` - used by `QWERTY.md`
-- [ ] `content/uploads/News/rssfeed112.png` - used by `News/News.md`
-
-Also replace `content/images/lekp.png` if the original is found. The current file is a crop from a screenshot.

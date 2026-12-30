@@ -47,4 +47,4 @@ Yra sudarytos trys [lietuviškos klaviatūros](Išdėstymai.md):
 -   [Parsisiunčiate](Siuntiniai.md) mažytę programėlę; ją įdiegiate.
 -   [Mokotės](Mokymasis.md) spausdinti naujuoju išdėstymu...
 
-... ir pradedate mėgautis visais jo teikiamais privalumais, kuriuos patirsite kaskart, kai tik prisėsite prie kompiuterio. Visus kilusius klausimus, pasiūlymus ar kitas mintis galite užduoti [Facebook grupėje](https://www.facebook.com/groups/981472761868680/) arba [Gitter](https://gitter.im/lekp-community/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge).
+... ir pradedate mėgautis visais jo teikiamais privalumais, kuriuos patirsite kaskart, kai tik prisėsite prie kompiuterio. Visus kilusius klausimus, pasiūlymus ar kitas mintis galite užduoti [Facebook grupėje](https://www.facebook.com/groups/981472761868680/).

@@ -37,7 +37,6 @@ code { font-size: 12px; overflow-wrap: anywhere; }
 #r_sidebar { width: 170px; }
 #sidebar li.current { background: #027CEE; }
 #sidebar li.current > a { color: #50AAFE; }
-#sidebar img[alt="Gitter"] { vertical-align: bottom; }
 #sidebar p.suggest { background: none; text-align: right; padding: 0; margin-top: -5px; font-size: 9px; }
 #sidebar p.suggest a { color: gray; }
 #Actions details { color: #444; text-align: right; }

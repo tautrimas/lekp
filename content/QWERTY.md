@@ -7,7 +7,7 @@ modified: "2009-11-21 17:51"
 
 ::: {.lframe style="margin: 0 0 0 80px"}
 
-[![QWERTY paminklas rusijoje](uploads/Main/qwerty_monument.jpg "QWERTY paminklas rusijoje"){width=400px}](http://englishrussia.com/?p=376)\
+[![QWERTY paminklas Rusijoje](uploads/Main/qwerty_monument.jpg "QWERTY paminklas Rusijoje"){width=400px}](http://englishrussia.com/?p=376)\
 QWERTY paminklas Rusijoje
 
 :::
@@ -23,4 +23,4 @@ Kodėl jis prastesnis ergonomijos atžvilgiu?
 -   Jums tenka net kelias raides iš eilės spausti tuo pačiu pirštu, ko tikrai, kiek įmanoma labiau, išvengta LEKP.
 -   QWERTY išdėstymas buvo specialiai sukurtas taip, kad angl. žodį „typewriter“ būtų galima surinkti naudojantis tik viena eile (bent jau legendai apie tai byloja (: )
 -   Šis išdėstymas negali parašyti visų lietuvių kalbai reikalingų skyrybos ženklų („“–§).
--   QWERTY nebuvo kurtas lietuvių kalbai, todėl diakritikai (ąčęėįšųūž) yra tiesiog sudėti „aplink“ raides. Dar paskutiniame XX a. buvo paplitę du išdėstymai: vienas su lietuviškomis raidėmis vietoje skyrybos ženklų ir Q W bei X raidžių, o kitas su diakritikais vietoje skaitmenų. Pastarasis ir prigijo, nors dabar yra ir [lietuviška standartinė klaviatūra](LietuviškaStandartinėKlaviatūra.md). Deja ji paveldi daug QWERTY savybių ergonomijos atžvilgiu.
+-   QWERTY nebuvo kurtas lietuvių kalbai, todėl diakritikai (ąčęėįšųūž) yra tiesiog sudėti „aplink“ raides. Dar paskutiniame XX a. dešimtmetyje buvo paplitę du išdėstymai: vienas su lietuviškomis raidėmis vietoje skyrybos ženklų ir Q W bei X raidžių, o kitas su diakritikais vietoje skaitmenų. Pastarasis ir prigijo, nors dabar yra ir [lietuviška standartinė klaviatūra](LietuviškaStandartinėKlaviatūra.md). Deja ji paveldi daug QWERTY savybių ergonomijos atžvilgiu.

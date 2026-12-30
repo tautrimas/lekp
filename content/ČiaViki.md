@@ -24,7 +24,7 @@ O dabar prie reikalo. Tau reikės tik nemokamos GitHub paskyros. Spausk **Redagu
 
 Vis dar nežinai nuo ko pradėti? Pastebėjai, kiek daug nuorodų turi šis puslapis į vidinius puslapius? Keliauk kad ir į [DUK](DUK.md) ir pridėk vieną nuorodą į pasirinktą puslapį. Tiks bet kas, svarbu, kad turinys būtų ypač susijęs ir **skaitytojas norėtų** ant nuorodos spustelti. O gal net gali pridėti ir atsakyti klausimą pats, kuris kilo?
 
-Kurie puslapiai mini tą, kurį skaitai, sužinosi paspaudęs **Nuorodos į** viršuje dešinėje. Bendro nuorodų skaičiaus sąrašo nebėra.
+Kurie puslapiai mini tą, kurį skaitai, sužinosi paspaudęs **Nuorodos į** viršuje dešinėje.
 
 Esi LEKP naudotojas? Užsirašyk (ir draugą užrašyk, jei naudoja) į [naudotojų lentą](Naudotojai.md). Taip pat, LEKP yra ne vienintelis išdėstymas lietuviams. Gal žinai daugiau? Rašyk juos į [kitus išdėstymus](KitiIšdėstymai.md). O gal gali padėti aprašyti [Skaičius ir ženklus](SkaičiaiŽenklai.md)? Puslapių užpildymui yra daug.
 

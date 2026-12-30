@@ -19,7 +19,7 @@ Tiesa, galima pridėti trumpą eilutę į savo .vimrc
 
 Ji sukeičia navigacijos klavišus taip, kad šie taptų intuityvesni. Kairė ranka judina kursorių aukšyn žemyn, dešinė – kairėn dešinėn.
 
-### VIM normal mode in QUERTY, insert mode in LEKP
+### VIM normal mode in QWERTY, insert mode in LEKP
 
 Ši viena ilga eilutė pakeičia visus klavišus į QWERTY pozicijas (pvz., patogūs HJKL). Tiesa, CTRL + \[klavišas\] kombinacijos vis tiek tokios pat kaip ir LEKP.
 

@@ -9,11 +9,11 @@ LEKP - **L**ietuviškos **E**rgonomiškos **K**laviatūros **P**rojektas. Tokiu 
 
 ### Kiek laiko užtruks išmokti naująjį išdėstymą?
 
-Daug kartų mažiau, nei reikėjo išmokti [QWERTY](QWERTY.md). Jei tiksliau, tai laikas priklauso nuo labai daug ko, bet apytiksliai tai turėtų užtrukti nedaugiau kaip porą mėnesių, kad sugrįžtumėte prie greičio artimo buvusiajam. Nepamirškite, kad jūsų pirštai jau yra koordinuoti, todėl mokymasis yra daug lengvesnis, nei koks jis buvo pačioje jūsų susipažinimo su kompiuteriu pradžioje.
+Daug kartų mažiau, nei reikėjo išmokti [QWERTY](QWERTY.md). Jei tiksliau, tai laikas priklauso nuo labai daug ko, bet apytiksliai tai turėtų užtrukti ne daugiau kaip porą mėnesių, kad sugrįžtumėte prie greičio artimo buvusiajam. Nepamirškite, kad jūsų pirštai jau yra koordinuoti, todėl mokymasis yra daug lengvesnis, nei koks jis buvo pačioje jūsų susipažinimo su kompiuteriu pradžioje.
 
-[Sirex](Profiles/Sirex.md) Pasiekė 50 žodžių per minutę greitį per **mėnesį** (tema buvo senajame LEKP forume, kuris nebeveikia).
+[Sirex](Profiles/Sirex.md) pasiekė 50 žodžių per minutę greitį per **mėnesį** (tema buvo senajame LEKP forume, kuris nebeveikia).
 
-Svetainės autoriui pakako **nedaugiau kaip mėnesio** praktikos, kad galėtų sukurti ir užpildyti [senąją LEKP svetainę](SenojiLekpSvetainė.md).
+Svetainės autoriui pakako **ne daugiau kaip mėnesio** praktikos, kad galėtų sukurti ir užpildyti [senąją LEKP svetainę](SenojiLekpSvetainė.md).
 
 ### Ar išmokęs LEKP dar galėsiu spausdinti savo buvusiu išdėstymu?
 
@@ -23,7 +23,7 @@ Svetainės autoriui pakako **nedaugiau kaip mėnesio** praktikos, kad galėtų s
 
 1.  Jūs galite labai greitai įdiegti [tvarkykles](Tvarkyklės.md) ir jas tuojau pat naudoti neperkrovus kompiuterio bei taip pat greitai jas ištrinti.
 1.  Jei neturite administratoriaus privilegijų ir negalite įdiegti tvarkyklių, jums tiks naudojimui paruoštas [AutoHotKey sukompiliuotas scenarijus](Windows.md). Pakaks tik paleisti programą ir jūs jau galite dirbti.
-1.  Jei nei vienas iš išvardytų variantų netinka, galite naudoti [konverterį](Konverteris.md) esantį pačioje svetainėje. Taip pat neužmirškite, kad blogiausiu atveju visada pravartu šiek tiek paspausdinti buvusiu įprastu išdėstymu, kad išlaikytumėte įgūdžius.
+1.  Jei nė vienas iš išvardytų variantų netinka, galite naudoti [konverterį](Konverteris.md) esantį pačioje svetainėje. Taip pat neužmirškite, kad blogiausiu atveju visada pravartu šiek tiek paspausdinti buvusiu įprastu išdėstymu, kad išlaikytumėte įgūdžius.
 
 ### Kodėl yra blogai spausdinti QWERTY?
 
@@ -33,7 +33,7 @@ Atsakymai [QWERTY](QWERTY.md) puslapyje.
 
 Netgi rekomenduotina specialiai naudotis QWERTY išdėstymu sužymėta klaviatūra. Daugiau informacijos [mokymosi](Mokymasis.md) skiltyje.
 
-### Kuo blogas LST 1582:2000 išdėstymas (standartinė Lietuviška klaviatūra ĄŽERTY)?
+### Kuo blogas LST 1582:2000 išdėstymas (standartinė lietuviška klaviatūra ĄŽERTY)?
 
 Žiūrėkite [Lietuviška standartinė klaviatūra](LietuviškaStandartinėKlaviatūra.md).
 
@@ -76,7 +76,7 @@ Net jei nuspręsite dabar nesimokyti LEKP, labai rekomenduotina išmėginti Balt
 
 Buvo. [Kiti išdėstymai](KitiIšdėstymai.md).
 
-### Kur dingo Caps Lock klaviškas?
+### Kur dingo Caps Lock klavišas?
 
 Jo nebėra. Žiūrėti [Caps Lock](CapsLock.md).
 

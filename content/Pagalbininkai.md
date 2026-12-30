@@ -15,4 +15,4 @@ Projektas negalėtų būti toks, koks yra dabar be šių žmonių:
 -   **[Rimas Kudelis](http://rq.lt/)** (slapyvardžiu „**RQ**“) – dėkui už gerą kritiką ir pasiūlymus.
 -   **Shai Coleman** – tai žmogus, kurio išdėstymo ([Colemak](Colemak.md)) įkvėptas pradėjau kurti LEKP. Tiesa, jis taip pat nepasididžiavo ir davė keletą naudingų patarimų. Nemaža dalis informacijos yra išversta ar kitaip panaudota iš Colemak svetainės.
 -   **Vytautas** (slapyvardžiu „**bumbulas**“) – pagalba ir patarimai dėliojant simbolius.
--   **[Vladas Tumasonis](http://www.mif.vu.lt/bpd25/lt/content/viewitem/33/)** – ačiū už kosultacijas ir sugaištą laiką pačioje projekto pradžioje.
+-   **[Vladas Tumasonis](http://www.mif.vu.lt/bpd25/lt/content/viewitem/33/)** – ačiū už konsultacijas ir sugaištą laiką pačioje projekto pradžioje.

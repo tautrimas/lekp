@@ -13,14 +13,14 @@ Po optimizavimo, atsirasdavo labai menkai besiskiriančių išdėstymų, todėl 
 
 Buvo sudarytas taisyklių rinkinys įvertinantis kiekvieną naują klaviatūrą. Idėja tokia, kad imama kiekviena aprašyta klavišų kombinacija taisyklėse ir kombinacijos taškų skaičius dauginamas iš kombinacijos dažnumo lietuviškuose ir angliškuose [tekstuose](QwertyĄžertyLekp.md).
 
-Taisykėse nurodyti klavišų simboliai atitinka [QWERTY](QWERTY.md) pozicijas.
+Taisyklėse nurodyti klavišų simboliai atitinka [QWERTY](QWERTY.md) pozicijas.
 
 ### Bendro pobūdžio taisyklės
 
 -   QAZXCV neleidžiama keisti vietos. S privalo likti kairėje, pagrindinėje eilėje (dėl Ctrl+S patogumo). Pagal [Colemak](Colemak.md).
 -   -15 Tas pats pirštas iš eilės.
 -   -12 Jei kl. nepatogioje pozicijoje ( QZXĘĖĮ P/.ŲŪ(' ), o kitas nespausdinamas kita ranka.
--   -15 Du klavišai yra abejose vidurinės eilės pusėse (pvz.: MP).
+-   -15 Du klavišai yra abiejose vidurinės eilės pusėse (pvz.: MP).
 -   +15 Pastarosios baudos sumažinimas, jei kombinacija yra patogi (MI, MO (su kaire ranka panašias kombinacijas sunku atlikti)).
 -   -3 Jei šokinėjama tarp eilių.
 -   -7 Ketvirtos eilės naudojimas.

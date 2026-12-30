@@ -29,7 +29,7 @@ LEKP, LEKPa, Baltic+ išdėstymų instaliaciniai failai skirti **„Windows“ 9
 1.  Išpakuojame archyvą.
 1.  Paleidžiame setup.exe bylą.
 1.  Atidarome archyvo katalogą *Caps* ir paleidžiame *Caps Lock į Backspace.reg*.
-    1.  Alternatyva: <https://github.com/randyrants/sharpkeys> arba <https://learn.microsoft.com/en-us/windows/powertoys/>, bet čios programos daro tą patį - modifikuoja registro įrašą.
+    1.  Alternatyva: <https://github.com/randyrants/sharpkeys> arba <https://learn.microsoft.com/en-us/windows/powertoys/>, bet šios programos daro tą patį - modifikuoja registro įrašą.
 1.  Spaudžiame Yes.
 1.  Sign out / Sign in dėl Caps Lock.
 1.  Diegimas baigtas.

@@ -7,7 +7,7 @@ modified: "2009-11-21 17:51"
 
 ::: {.lframe style="margin: 0 0 0 80px"}
 
-[![QWERTY paminklas rusijoje](uploads/Main/qwerty_monument.jpg "QWERTY paminklas rusijoje"){width=400px}](http://englishrussia.com/?p=376)\
+[![QWERTY paminklas Rusijoje](uploads/Main/qwerty_monument.jpg "QWERTY paminklas Rusijoje"){width=400px}](http://englishrussia.com/?p=376)\
 QWERTY paminklas Rusijoje
 
 :::

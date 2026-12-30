@@ -27,7 +27,6 @@
 - [Čia yra viki!](ČiaViki.md)
 - [Visi naujausi pakeitimai](https://github.com/tautrimas/lekp/commits/master)
 - [Smėlio dėžė](WikiSandbox.md)
-- [Nuorodų skaičius](ČiaViki.md)
 
 ::: suggest
 [Pasiūlyti meniu punktą](MeniuSiūlymai.md)

@@ -3,7 +3,7 @@ title: "Linux"
 modified: "2023-07-12 15:05"
 ---
 
-Naujos XOrg versijos LEKP turi **įdiegtą pagal nutylėjimą**. Tereikia naująjį išdėstymą pasirinkti savo aplinkos išdėstymų keitiklyje. Jis yra prie prie visų [lietuviškų išdėstymų](KitiIšdėstymai.md). Kadangi [Caps Lock](CapsLock.md) mygtukas pakeičiamas Backspace, reikia atlikti keletą papildomų pataisymų, jei Caps Lock veikia netaisyklingai.
+Naujos XOrg versijos LEKP turi **įdiegtą pagal nutylėjimą**. Tereikia naująjį išdėstymą pasirinkti savo aplinkos išdėstymų keitiklyje. Jis yra prie visų [lietuviškų išdėstymų](KitiIšdėstymai.md). Kadangi [Caps Lock](CapsLock.md) mygtukas pakeičiamas Backspace, reikia atlikti keletą papildomų pataisymų, jei Caps Lock veikia netaisyklingai.
 
 ## KDE
 
@@ -28,7 +28,7 @@ Jau tikriausiai supratote, kad reikia kokiu nors būdu automatiškai paleisti ta
 1.  */home/vartotojo\_vardas/* kataloge sukuriame failą **.xinitrc** (jeigu jis yra tai tiesiog paredaguojame). Vėlgi, tai tik dar vienas būdas paleisti komandą automatiškai.
 1.  Faile įrašome naują eilutę **xset r 66**.
 1.  Išdėstymus galima padaryti pasiekiamus per savo grafinės aplinkos klaviatūrų išdėstymų programą – taip keisti juos bus patogiausia ir intuityviausia (KDE ir GNOME instrukcijos buvo senajame LEKP forume, kuris nebeveikia).
-1.  Norėdami iš karto naudoti išdėstymą, konsolėje rašykite: **setxkbmap lekp** arba **setxkbmap lekp a** arba **setxkbmap lekp batlicplus**.
+1.  Norėdami iš karto naudoti išdėstymą, konsolėje rašykite: **setxkbmap lekp** arba **setxkbmap lekp a** arba **setxkbmap lekp balticplus**.
 1.  Numatytąjį išdėstymą galite patys nustatyti */etc/X11/xorg.conf* faile pakeisdami **Option "Xkblayout"** eilutę, nustatydami **"Option "Xkblayout" "\<lekp, lekpa arba balticplus\>""**.
 
 ## VIM

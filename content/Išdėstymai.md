@@ -15,7 +15,7 @@ Dėmesio: išdėstymų paveikslėlius .svg ir .pdf formatu galima atsisiųsti sk
 
 ![LEKP išdėstymas](images/lekp.png "LEKP išdėstymas")
 
-Skirtas Europietiško standarto klaviatūroms.
+Skirtas europietiško standarto klaviatūroms.
 
 ## LEKPa
 

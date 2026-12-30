@@ -1,5 +1,5 @@
 ---
-title: "Sudarytas veikiantis Mac OSX išdėstymas"
+title: "Sudarytas veikiantis Mac OS X išdėstymas"
 modified: "2010-01-14 09:44"
 ---
 

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>$title :: LEKP</title>
+	$head
+	<link rel="stylesheet" href="${root}theme/style.css">
+	<link rel="stylesheet" href="${root}theme/lekp.css">
+</head>
+<body>
+
+<div id="header">
+	<div id="siteheader">
+		<div class="sitetitle"><a href="$home">LEKP</a></div>
+		<div class="sitetag">Lietuviškos ergonomiškos klaviatūros projektas</div>
+	</div>
+	<div class="headerright">
+		<ul>
+			<li><a href="$home">Pagrindinis</a></li>
+			<li><a href="${root}Siuntiniai">Siuntiniai</a></li>
+			<li><a href="${root}Kontaktai">Kontaktai</a></li>
+		</ul>
+	</div>
+</div>
+
+<div id="content">
+	<div id="contentleft">
+		<a href="$group_url" class="pagegroup">$group</a>
+		<h1><a href="$page_url">$title</a></h1>
+		<div id="wikitext">
+$body
+		</div>
+	</div>
+
+	<div id="r_sidebar">
+		<ul>
+			<li id="Actions">
+				<div class="pageactions">
+					<ul>
+						<li><a href="$page_url">Peržiūrėti</a></li>
+						<li><a href="$repository/edit/master/content/$source"><strong>Redaguoti</strong></a></li>
+						<li><a href="$repository/upload/master/content/uploads/$group">Prisegti</a></li>
+						<li><a href="$repository/commits/master/content/$source">Istorija</a></li>
+						<li><a href="javascript:window.print()">Spausdinti</a></li>
+						<li><a href="${root}search?q=$name">Nuorodos į</a></li>
+						<li><a class="discuss" href="$repository/issues">Aptarimas</a></li>
+						<li><a href="${root}Prenumeravimas">Prenumeravimas</a></li>
+					</ul>
+				</div>
+			</li>
+			<li id="Search">
+				<h2>Surask, ko ieškai!</h2>
+				<div class="search">
+					<form id="searchform" action="${root}search" method="get">
+						<fieldset>
+							<input class="searchBox" type="text" name="q" aria-label="Paieška">
+							<input class="searchButton" type="submit" value="Pirmyn">
+						</fieldset>
+					</form>
+				</div>
+			</li>
+		</ul>
+		<div id="sidebar">
+$sidebar
+		</div>
+	</div>
+</div>
+
+<div style="clear: both;"></div>
+<div id="footerbg">
+	<div id="footer">
+		<div class="footer">
+			$modified
+			<p>Išdėstymo autorius – <strong>Tautrimas Pajarskas</strong></p>
+		</div>
+		<a rel="license" href="https://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons License" style="border-width:0; margin-bottom:5px" src="${root}theme/images/cc-by.png"></a><br>
+		<a href="$home">LEKP viki</a> tekstas yra licenzijuotas <a rel="license" href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported License</a>.
+		<p id="credits"><a href="http://www.briangardner.com/themes/dropshadow-wordpress-theme.htm">Drop Shadow</a> theme adapted by <a href="https://github.com/Nepherim/DropShadow">David Gilbert</a>, powered by <a href="https://www.pmwiki.org/">PmWiki</a></p>
+	</div>
+</div>
+
+</body>
+</html>

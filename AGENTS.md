@@ -34,7 +34,6 @@ These files of the old site are lost for now. Put each one at its path and the l
 - [ ] `content/uploads/Main/Baltic_vista_1.0.zip` - used by `FileBalticVista.md`
 - [ ] `content/uploads/Main/LEKP_1.1.zip` - used by `FileLekp.md`
 - [ ] `content/uploads/Main/LEKP_TypeFaster_1.0.zip` - used by `FilePamokosTypeFaster.md`
-- [ ] `content/uploads/Main/LEKP_mac-1.0.2.zip` - used by `MacOSX.md`
 - [ ] `content/uploads/Main/LEKP_vista_1.1.zip` - used by `FileLekpVista.md`
 - [ ] `content/uploads/Main/LEKPa_1.1.zip` - used by `FileLekpa.md`
 - [ ] `content/uploads/Main/LEKPa_KTouch_2.0.0.tar.bz2` - used by `FilePamokosKTouch.md`

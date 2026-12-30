@@ -1,16 +1,16 @@
 ---
 title: "Mac OS X"
-modified: "2023-09-23 22:43"
+modified: "2026-12-30 17:45"
 ---
 
 ::: {style="margin:0 0 25px 0;"}
 
 ::: {.frame .download}
-**LEKP\_mac-1.0.2.zip** (11 KB)
+**LEKP\_mac-1.0.3.zip** (4 KB)
 
 LEKP išdėstymų failai Mac OS X operacinėms sistemoms. ([Versijų istorija](MacOSXVersijos.md))
 
-[Atsisiųsti](uploads/Main/LEKP_mac-1.0.2.zip){.button}
+[Atsisiųsti](uploads/Main/LEKP_mac-1.0.3.zip){.button}
 :::
 
 :::

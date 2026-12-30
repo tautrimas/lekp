@@ -1,7 +1,11 @@
 ---
 title: "Mac OS X versijos"
-modified: "2021-01-31 13:24"
+modified: "2026-12-30 17:45"
 ---
+
+## 1.0.3
+
+-   LEKPa išdėstyme veikia ir europietiškų (ISO) klaviatūrų klavišas kairėje nuo „1“: \`, \~ ir ´.
 
 ## 1.0.2
 

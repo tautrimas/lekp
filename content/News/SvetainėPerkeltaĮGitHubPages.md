@@ -1,5 +1,6 @@
 ---
 title: "Svetainė perkelta į GitHub Pages"
+modified: "2026-12-30 23:49"
 ---
 
 Šiandien (2026-12-30) pagrindinė viki iškelta iš PmWiki į GitHub Pages.

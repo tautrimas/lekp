@@ -8,7 +8,7 @@ Svetainės pakeitimus galima stebėti keliais būdais.
 ## Peržiūra naršyklėje
 
 -   Visi pakeitimai matomi [bendroje istorijoje](https://github.com/tautrimas/lekp/commits/master).
--   Vieno puslapio pakeitimus parodo nuoroda **Istorija** viršuje dešinėje. Pavyzdžiui, [šio puslapio istorija](https://github.com/tautrimas/lekp/commits/master/content/Prenumeravimas.md).
+-   Vieno puslapio pakeitimus parodo nuoroda **Istorija** viršuje dešinėje. Prie kiekvienos eilutės matysi, kas ir kada ją keitė. Pavyzdžiui, [šio puslapio istorija](https://github.com/tautrimas/lekp/blame/master/content/Prenumeravimas.md).
 
 ## Prenumerata srautu
 
@@ -21,7 +21,7 @@ Jei nori sekti pakeitimus nesilankydamas be reikalo svetainėje, prenumeruok juo
 -   **Visa [grupė](Grupė.md)**, pavyzdžiui, [Naujienos](News/News.md):\
     <https://github.com/tautrimas/lekp/commits/master/content/News.atom>
 
-Kito puslapio srauto adresą gausi paprastai: spausk **Istorija** ir adreso gale prirašyk `.atom`.
+Kito puslapio srauto adresą gausi paprastai: antrame pavyzdyje vietoje `DUK.md` įrašyk to puslapio failo vardą.
 
 Nori sekti kelis puslapius? Užsiprenumeruok kiekvieno jų srautą atskirai.
 

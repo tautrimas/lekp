@@ -40,7 +40,9 @@ code { font-size: 12px; overflow-wrap: anywhere; }
 #sidebar img[alt="Gitter"] { vertical-align: bottom; }
 #sidebar p.suggest { background: none; text-align: right; padding: 0; margin-top: -5px; font-size: 9px; }
 #sidebar p.suggest a { color: gray; }
-#Actions a.discuss::after { content: " ?"; }
+#Actions details { color: #444; text-align: right; }
+#Actions summary { cursor: pointer; }
+#Actions .pageactions details li { display: block; }
 .searchBox { width: 95px; background: #EFEFEF; }
 .searchButton { width: 45px; }
 #search-results mark { background: #ffef9e; }

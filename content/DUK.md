@@ -7,6 +7,10 @@ modified: "2011-10-27 12:08"
 
 LEKP - **L**ietuviškos **E**rgonomiškos **K**laviatūros **P**rojektas. Tokiu trumpiniu vadinasi ir pats išdėstymas.
 
+### Kam optimizuotas LEKP?
+
+Lietuvių ir anglų kalboms bei programavimui. Raidžių vietos parinktos pagal lietuviškus ir angliškus tekstus, o ženklų – ir pagal įvairių programavimo kalbų kodą. Daugiau informacijos [sudarymo metodikos](SudarymoMetodika.md) puslapyje.
+
 ### Kiek laiko užtruks išmokti naująjį išdėstymą?
 
 Daug kartų mažiau, nei reikėjo išmokti [QWERTY](QWERTY.md). Jei tiksliau, tai laikas priklauso nuo labai daug ko, bet apytiksliai tai turėtų užtrukti ne daugiau kaip porą mėnesių, kad sugrįžtumėte prie greičio artimo buvusiajam. Nepamirškite, kad jūsų pirštai jau yra koordinuoti, todėl mokymasis yra daug lengvesnis, nei koks jis buvo pačioje jūsų susipažinimo su kompiuteriu pradžioje.
@@ -60,7 +64,7 @@ Verta, jei norite ergonomiškų išdėstymo savybių. Kaip jau buvo minėta, [Ą
 
 ### Ar LEKP geriau už QWERTY ar ĄŽERTY programavime?
 
-Viskas priklauso nuo skonio, bet [ženklai](SkaičiaiŽenklai.md) buvo sudėlioti taip, kad atitiktų populiariausias programavimo kalbas (patogu įvesti lygybes, skliaustus ir kt.)
+LEKP optimizuotas ir programavimui: [ženklai](SkaičiaiŽenklai.md) buvo sudėlioti taip, kad atitiktų populiariausias programavimo kalbas (patogu įvesti lygybes, skliaustus ir kt.). Vis dėlto daug kas priklauso nuo skonio.
 
 ### Šiuo metu aš neturiu laiko mokytis naujo išdėstymo
 

@@ -9,7 +9,7 @@ Dėmesio: išdėstymų paveikslėlius .svg ir .pdf formatu galima atsisiųsti sk
 
 :::
 
-„Lietuviškos ergonomiškos klaviatūros projektas“ siūlo tris išdėstymus.
+„Lietuviškos ergonomiškos klaviatūros projektas“ siūlo tris išdėstymus. LEKP ir LEKPa [optimizuoti](SudarymoMetodika.md) lietuvių ir anglų kalboms bei programavimui.
 
 ## LEKP
 

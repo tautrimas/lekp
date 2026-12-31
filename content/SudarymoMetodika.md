@@ -3,6 +3,8 @@ title: "Sudarymo metodika"
 modified: "2009-11-23 21:34"
 ---
 
+LEKP optimizuotas lietuvių ir anglų kalboms bei programavimui. Raidės išdėstytos pagal lietuviškus ir angliškus tekstus, o [simboliai](SkaičiaiŽenklai.md) – ir pagal programų kodą.
+
 ## Algoritmas
 
 Klaviatūra sudaryta naudojant [genetinius algoritmus](http://lt.wikipedia.org/wiki/Genetiniai_algoritmai). Nebuvo naudota rekombinacija – apsieita vien su mutacijomis, nes geno forma buvo pati paprasčiausia: kiekvienai mygtuko vietai nurodytas vienas simbolis. Jei vyktų kryžiavimas, vienas ar keli simboliai taptų besikartojantys.

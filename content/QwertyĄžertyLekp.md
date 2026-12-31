@@ -27,7 +27,8 @@ Didesnis paveikslėlis matomas paspaudus ant jo.
 -   Jūs galėsite išspausdinti visus lietuvių kalbai reikalingus simbolius nekeisdami išdėstymo.
 -   Skaitmenys yra išdėstyti taip, kad juos galėtumėte rinkti viena ranka, kaip tai darote klaviatūros skaičių dalyje.
 -   LEKP yra daug lengviau išmokti, nes nuo pat pirmųjų „aklojo rašymo“ pamokų jūs jau galėsite spausdinti žodžius, o ne priebalsių kratinius. Taip visas mokymasis tampa lyg dar vienu nauju žaidimu ar pramoga.
--   Taip pat galėsite rašyti greičiau ir anglų kalba, nes LEKP išdėstymas yra puikiai su ja suderinamas.
+-   Taip pat galėsite rašyti greičiau ir anglų kalba, nes LEKP raidžių vietos [parinktos](SudarymoMetodika.md) ir pagal angliškus tekstus.
+-   LEKP optimizuotas ir programavimui: [ženklai](SkaičiaiŽenklai.md) išdėstyti pagal jų dažnumą įvairių programavimo kalbų kode.
 
 ## Taip pat žiūrėkite
 
